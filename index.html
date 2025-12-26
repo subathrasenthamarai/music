@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Music Player</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="player-card">
+        <div class="album-art" id="albumArt">
+            <i class="ri-headphone-fill"></i>
+        </div>
+
+        <div class="track-info">
+            <h2>munbe vaa 🎶</h2>
+            <p>A R Rahman• Sillunu oru kadhal</p>
+        </div>
+
+        <div class="progress-area">
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="time-info">
+                <span>0:00</span>
+                <span>5:12</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn-secondary"><i class="ri-shuffle-line"></i></button>
+            <button class="btn-secondary"><i class="ri-skip-back-fill"></i></button>
+
+            <button class="play-btn" id="playToggle">
+                <i class="ri-play-fill" id="playIcon"></i>
+            </button>
+
+            <button class="btn-secondary"><i class="ri-skip-forward-fill"></i></button>
+            <button class="btn-secondary"><i class="ri-repeat-line"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
